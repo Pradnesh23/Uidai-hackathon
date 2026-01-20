@@ -1,0 +1,16 @@
+{
+  "analysis_date": "2026-01-20 19:36",
+  "total_records": 2071687,
+  "total_enrolments": 49295174,
+  "minor_count": 4863424,
+  "adult_count": 44431750,
+  "minor_pct": 9.87,
+  "states_count": 36,
+  "districts_count": 975,
+  "pincodes_count": 19741,
+  "date_range": "2025-03-01 to 2025-12-29",
+  "anomalies_count": 1,
+  "forecast_30day": -4400887,
+  "forecast_mae": 402345,
+  "weekday_share": 60.62
+}

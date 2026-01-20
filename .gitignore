@@ -1,0 +1,21 @@
+# Raw data files (too large)
+api_data_*.csv
+
+# Cleaned data (200MB+)
+output/cleaned_aadhaar_data.csv
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
